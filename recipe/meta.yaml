@@ -3,7 +3,7 @@
 
 package:
   name: r-thematic
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 609a7c5dfa64b9e6796059078b09bdad1377d072174ea3425b3c2e0c18ad4145
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
